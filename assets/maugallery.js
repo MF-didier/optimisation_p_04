@@ -1,4 +1,4 @@
-(function($) {
+ (function($) {
   $.fn.mauGallery = function(options) {
     var options = $.extend($.fn.mauGallery.defaults, options);
     var tagsCollection = [];
@@ -158,6 +158,9 @@
         imagesCollection[imagesCollection.length - 1];
       $(".lightboxImage").attr("src", $(next).attr("src"));
     },
+
+    /*next = imagesCollection[index] || imagesCollection[imagesCollection.length - 1];  */ 
+    
     nextImage() {
       let activeImage = null;
       $("img.gallery-item").each(function() {
